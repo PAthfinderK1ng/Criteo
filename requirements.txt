@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+fastapi
+uvicorn[standard]
+joblib
+pydantic
+python-dotenv
+requests
+httpx
